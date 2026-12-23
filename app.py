@@ -5,7 +5,7 @@ app = FastAPI()
 @app.get("/")
 def Home():
     return {
-        "message" : "Hello 001",
+        "message" : "Hello 002",
         "status": "running",
         "version": "3.0.0"
     }
